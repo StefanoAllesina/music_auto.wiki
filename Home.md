@@ -23,7 +23,13 @@
 - Maybe introduce different types of bookmarks? E.g., `# A first-level bookmark`, `## A second level bookmark embedded in the preceding first-level bookmark`
 
 ## GUI
-
+- Maybe it's worth taking an open source drawing program and modify it?
+- It should support raster and vector graphics, and have tools like draw a box, resize a box, and remove a box.
 
 ## Compilation
+- The code can be made more general, by specifying from the command line the size of the page, the number of lines per page, and the step. 
+- Need to implement: bookmarks.
+- Need to implement: combine short boxes in the same line.
 
+## On-the-fly modification
+- Need to write a simple GUI to do this.
