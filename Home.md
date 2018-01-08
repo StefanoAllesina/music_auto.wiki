@@ -26,6 +26,12 @@
 - Maybe it's worth taking an open source drawing program and modify it?
 - It should support raster and vector graphics, and have tools like draw a box, resize a box, and remove a box.
 
+### Standalone GUIs
+If we want to start from scratch, look [here](https://docs.python.org/2/library/othergui.html)
+
+### Browser-based
+There are a number of projects with this idea. I expect the trouble to be capturing clicks from the user. But maybe we can do without? This type of things should be easy to work with. [Here](https://github.com/speezepearson/browsergui) a good example and a list of alternatives.
+
 ## Compilation
 - The code can be made more general, by specifying from the command line the size of the page, the number of lines per page, and the step. 
 - The code relies on `pdftk`, which I believe uses `pdflatex` to create pdfs. Maybe choose a lower impact alternative?
