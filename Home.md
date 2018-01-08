@@ -28,6 +28,8 @@
 
 ## Compilation
 - The code can be made more general, by specifying from the command line the size of the page, the number of lines per page, and the step. 
+- The code relies on `pdftk`, which I believe uses `pdflatex` to create pdfs. Maybe choose a lower impact alternative?
+- The compilation is quite slow (about 1 min for the finished product)
 - Need to implement: bookmarks.
 - Need to implement: combine short boxes in the same line.
 
