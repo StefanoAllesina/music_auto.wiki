@@ -41,3 +41,9 @@ There are a number of projects with this idea. I expect the trouble to be captur
 
 ## On-the-fly modification
 - Need to write a simple GUI to do this.
+
+## Notes on meeting with Graham
+
+- Can we have coordinates for bookmarks
+- Can we add text or comments to the pages / images?
+- Server vs. local computer
