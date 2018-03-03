@@ -38,6 +38,7 @@ There are a number of projects with this idea. I expect the trouble to be captur
 - The compilation is quite slow (about 1 min for the finished product)
 - Need to implement: bookmarks.
 - Need to implement: combine short boxes in the same line.
+- https://www.daniweb.com/programming/software-development/threads/83718/paste-a-image-into-another
 
 ## On-the-fly modification
 - Need to write a simple GUI to do this.
