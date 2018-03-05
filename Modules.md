@@ -11,7 +11,7 @@ output: data.json
 ## NodeJS
 
 ## Compile
-input: /path/to/temp/folder/csv /path/to/project/pages/<images are here>
+input: /path/to/temp/folder/csv, /path/to/project/pages/<images are here>, /path/to/temp/, number_of_lines_per_page (3 or 4)
 
 output: /path/to/temp/finalPDF
 
